@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Grocery List</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container"> <!--Parent-->
+        <h1>Grocery</h1>
+        <div class="input-group"> <!--Child-->
+            <input type="text" id="item-input" placeholder="Enter an item..."> <!--Grandchild 1-->
+            <button id="add-btn">Add Item</button> <!--Grandchild 2-->
+        </div>
+
+        <ul id="grocery-list">
+            <!-- Items will be added here dynamically-->
+        </ul>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
